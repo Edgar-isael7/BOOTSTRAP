@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omnilifee</title>
+    <link rel="icon" href="imagenes/LOGO.ico">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="STYLE.css">
+</head>
+<body>
+  <header>
+
+<!--MENU-->
+<nav class="navbar navbar-expand-sm" style="background-color: #9952eb;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="imagenes/logo2.jpg" alt="logo2" width="400px;" class="d-inline-block align-text-center">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+        <li class="nav-item">
+          <!--<a class="nav-link disabled" aria-disabled="true" href="inscripción.html">Inscripción</a>
+        </li>-->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="productos-madre.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Productos
+          </a>
+          <ul class="dropdown-menu" style="background-color: #9952eb;">
+            <li><a class="dropdown-item" href="productos-belleza.html">Belleza</a></li>
+            <li><a class="dropdown-item" href="productos-nutricion.html">salud y nutricion</a></li>
+            <li><a class="dropdown-item" href="productos-mercancia.html">Mercancia</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <ul>
+          <li class="submenu">
+            <img id="img-carrito" src="imagenes/c-icono.png" alt="car">
+              <div id="carrito">
+                <table id="lista-carrito">
+                    <thead>
+                      <tr>
+                        <th>Imagenes</th>
+                        <th>Nombre</th>
+                        <th>Precio</th>
+                      </tr>
+                    </thead>
+                      <tbody></tbody>
+                </table>
+                <a href="#" id="vaciar-carrito" class="btn-3">Vaciar carrito</a>
+              </div>
+          </li>
+      </ul>
+  </div>
+
+  </div>
+</nav>
+</header>
+
+
+
+
+<!--container aqui iran las tarjetas-->
+<main class="products container">
+  <h2>Productos</h2>
+
+    <div class="box-container" id="lista-1">
+
+        <div class="box">
+          <img src="imagenes/mercancia/bote.webp" alt="">
+          <div class="product-txt">
+              <h3>Spormixer.</h3>
+              <p>Mexclador.</p>
+              <p class="precio">$285</p>
+         <!--     <a href="#" class="btn-1">Mas Informacion</a>  -->
+              <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+          </div>
+        </div>
+        
+        <div class="box">
+          <img src="imagenes/mercancia/b-opti.webp" alt="">
+          <div class="product-txt">
+              <h3>Bolsa optimus.</h3>
+              <p>La mejor opcion para transportar tus productos.</p>
+              <p class="precio">$35</p>
+          <!--    <a href="#" class="btn-1">Mas Informacion</a> -->
+              <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="imagenes/mercancia/maletin.webp" alt="">
+          <div class="product-txt">
+              <h3>Maletin oficial.</h3>
+              <p>Maletin compacto.</p>
+              <p class="precio">$400</p>
+       <!--       <a href="#" class="btn-1">Mas Informacion</a>  -->
+              <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="imagenes/mercancia/kit-basico.webp" alt="">
+          <div class="product-txt">
+              <h3>Kit de inicio.</h3>
+              <p>Todo lo necesario para un nuevo comienzo.</p>
+              <p class="precio">$650</p>
+
+              <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="imagenes/mercancia/rompe-v.webp" alt="">
+          <div class="product-txt">
+              <h3>Rompeviento Unisex.</h3>
+              <p>Chamarra Rompevientos morada.</p>
+              <p class="precio">$740</p>
+          <!--    <a href="https://portal.omnilife.com/productos/rompevientos-omnilife-unisex-9704828" class="btn-1">Mas Informacion</a> -->
+              <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="imagenes/mercancia/per-m.webp" alt="">
+          <div class="product-txt">
+              <h3>Fragancia suceesi her.</h3>
+              <p>Notas de uva, pimienta rosa, que brinda matices dulces.</p>
+              <p class="precio">$755</p>
+          <!--       <a href="#" class="btn-1">Mas Informacion</a> -->
+              <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="imagenes/mercancia/per-h.webp" alt="">
+          <div class="product-txt">
+              <h3>Fragancia succesi for.</h3>
+              <p>Amaderado especiado oriental.</p>
+              <p class="precio">$755</p>
+         <!--     <a href="#" class="btn-1">Mas Informacion</a>-->
+              <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+          </div>
+        </div>
+    </div>
+
+    <div class="btn-2" id="load-more">Cargar Mas</div>
+</main>
+<!--FOOTER-->
+
+<footer class="footer">
+  <div class="footer-content container">
+    <div class="link">
+      <div class="col"><a href="https://www.facebook.com/omnilifeoficial" class="text-decoration-none"><i class="bi bi-facebook"></i> Facebook</a></div>
+      <div class="col"><a href="https://x.com/Omnilife" class="text-decoration-none"><i class="bi bi-twitter-x"></i> Twitter</a></div>
+      <div class="col"><a href="https://www.instagram.com/omnilifeoficial/" class="text-decoration-none"><i class="bi bi-instagram"></i> Instagram</a></div>
+      <div class="col"><a href="https://www.youtube.com/omnilifeoficial" class="text-decoration-none"><i class="bi bi-youtube"></i> YouTube</a></div>
+    </div>
+  </div>
+  </footer>
+
+  <script  src="script.js"></script> 
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>

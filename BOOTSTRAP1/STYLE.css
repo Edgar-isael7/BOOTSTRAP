@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    font-family: 'poppins', sans-serif;
+}
+img{
+   max-width: 100%; /* hace responsivo las imagenes*/
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.navbar{
+    background-color:  #9952eb;
+    
+}
+
+.submenu {
+    position: relative;
+}
+.submenu #carrito{
+    display: none;
+}
+.submenu:hover #carrito{
+    display: block;
+    position:absolute;
+    right: 0;
+    backdrop-filter: blur(10px);
+    top: 100%;
+    z-index: 5; /* checar para que sirve*/
+    background-color: #4E4B5076;
+    padding: 20px;
+    min-width: 400px;
+
+}
+table{
+
+    width: 100%;
+}
+th,td{
+    color: #FFFFFF;
+}
+.borrar{
+    background-color: #9bce21;
+    border-radius: 50%;
+    padding: 5px 10px;
+    color: #FFFFFF;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.header-txt{
+    flex-basis: 50%;
+    margin-right: 25px;
+}
+.hearder-txt h1 {
+    font-size: 70px;
+    text-transform: capitalize;
+    line-height: 1;
+    color: #111419;
+    margin-bottom: 35px;
+}
+
+.header-txt p{
+    font-size: 17px;
+    color: #515557;
+    margin-bottom: 32px;
+}
+.buttons{
+    display: flex;
+}
+.btn-1{ /*esto aplica para todos los botones "btn-1*/
+    text-decoration: none;
+
+
+background-color:#9952eb;
+margin-top: 50px;
+display: inline-block;
+padding: 11px 35px;
+border-radius: 25px;
+color: #FFFFFF;
+font-size: 16px;
+cursor: pointer;
+box-shadow: 0 5px 10px rgba(0, 0, 0, 2);
+margin-bottom: 16px;
+
+
+
+}
+
+/* contenedor de tarjetas del carrito*/
+.products{
+    padding: 0 0 50px 0;
+    text-align: center;
+}
+h2{
+    font-size: 40px;
+    color: #111419;
+}
+.box-container{
+    margin-top: 55px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.box{
+    border-top: 2px solid #9952eb;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 2);
+    background-color: #f6fafb;
+    display: none;
+
+}
+.box:nth-child(1),
+.box:nth-child(2),
+.box:nth-child(3),
+.box:nth-child(4){
+    display: inline-block;
+}
+.box img{
+    height: 200px;
+}
+.product-txt{
+  font-size: 20px;  
+  color: #111419;
+  margin-bottom: 10px;
+}
+.product-txt p{
+    margin-bottom: 25px;
+    color: #515557;
+}
+.precio{
+    font-size: 17px;
+    font-weight: 700px;
+    color: #ff9100 !important;
+}
+.btn-2, .btn-3{
+text-decoration: none;
+
+
+background-color:#9952eb;
+margin-top: 50px;
+display: inline-block;
+padding: 11px 35px;
+border-radius: 25px;
+color: #FFFFFF;
+font-size: 16px;
+cursor: pointer;
+box-shadow: 0 5px 10px rgba(0, 0, 0, 2);
+}
+.btn-2:hover,.btn-1:hover{
+    background-color: #13462e;
+
+}
+.btn-3:hover{
+    background-color: #ff9100;
+}
+.btn-3{
+    margin: 0px;
+    padding: 8px 25px;
+    border-radius: 5px;
+}
+
+/*testimonial*/
+.testimonial{
+    padding: 100px 0;
+    text-align: center;
+}
+.testimonial-content{
+    display: flex;
+    justify-content: space-between ;
+    margin-top: 50px;
+}
+.testimonial-1{
+    flex-basis: calc(50%-20px);
+    padding: 50px;
+    text-align: left;
+    background-color: #f6fafb;
+    border-top: 5px solid #9952eb;
+}
+.testimonial-1 img{
+max-width: 100px;
+}
+.testimonial-1 h4{
+    font-size: 14px;
+    color: #111419;
+}
+.testimonial-1 p{
+    color: #515557;
+    margin-bottom: 25px;
+}
+/*footer*/
+.footer{
+    background-color: #9952eb;
+    padding: 100px 0;
+}
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+}
+.link h3{
+    color: #FFFFFF;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.link a{
+    color:#aeafaf;
+    display: block;
+    margin-bottom: 10px;
+}
+.link a:hover{
+    color: #9bce21;
+}
+
+
+/*acomodo del header*/
+.products{
+    padding: 0 30px 30px 30px;
+}
+.testimonial{
+    padding: 30px;
+}
+.testimonial-content{
+    margin-top: 20px;
+    flex-direction: column;
+}
+.testimonial-1{
+    padding: 25px;
+    margin-bottom: 25px;
+}
+.footer{
+padding: 30px;
+}
+.footer-content{
+    flex-direction: column;
+    text-align: center;
+}
+/* tablas*/
+
